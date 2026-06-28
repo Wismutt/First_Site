@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <title>My site</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="css/blog.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap&subset=cyrillic" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/blog.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="img/logo.png" alt="Логотип сайта">
+      	<ul>
+      		<li><a href="index.html" class="menu-element" title="На главную">Главная</a></li>
+      		<li><a href="#services" class="menu-element" data-link="services" title="Об услугах">Услуги</a></li>
+      		<li><a href="gallery.html" class="menu-element" title="Фотогалерея">Галерея</a></li>
+      		<li><a href="contacts.html" class="menu-element" title="Контактные данные">Контакты</a></li>
+          <li><a href="blog.html" class="menu-element" title="На страницу блога">Блог</a></li>
+      	</ul>
+        <div id="hamburger" class="icon ">&#9776;</div>
+      </nav>
+    </header>
+    <main>
+      <section id="top">
+        <img class="top-image" src="img/main1.jpg" alt="Обложка страницы">
+      </section>
+      <article class="blog-article">
+        <div class="blog-container">
+          <!-- Запись в блоге -->
+          <section class="blog-card">
+            <div class="blog-header">
+              <div class="blog-cover">
+              </div>
+            </div>
+            <div class="blog-body">
+              <div class="blog-title">
+                <h2>Lorem ipsum dolor sit amet, consectetur adipisicing elit</h2>
+              </div>
+              <div class="blog-text">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed eiusm Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris u in reprehenderit in voluptate velit esse cillum dolore eu fugiat par sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+              </div>
+              <div class="blog-tags">
+                <ul>
+                  <li><a href="#">lorem</a></li>
+                  <li><a href="#">proident</a></li>
+                  <li><a href="#">amet</a></li>
+                  <li><a href="#">laborum</a></li>
+                </ul>
+              </div>
+              <div class="blog-footer">
+                <div class="blog-published-date">
+                  3 дня назад
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="blog-card">
+            <div class="blog-header">
+              <div class="blog-cover">
+              </div>
+            </div>
+            <div class="blog-body">
+              <div class="blog-title">
+                <h2>Lorem ipsum dolor sit amet, consectetur adipisicing elit</h2>
+              </div>
+              <div class="blog-text">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed eiusm Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris u in reprehenderit in voluptate velit esse cillum dolore eu fugiat par sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+              </div>
+              <div class="blog-tags">
+                <ul>
+                  <li><a href="#">lorem</a></li>
+                  <li><a href="#">proident</a></li>
+                  <li><a href="#">amet</a></li>
+                  <li><a href="#">laborum</a></li>
+                </ul>
+              </div>
+              <div class="blog-footer">
+                <div class="blog-published-date">
+                  3 дня назад
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <aside class="blog-aside">
+          <div class="aside-search">
+            <h3 class="search-title">Поиск в блоге</h3>
+            <div class="search-delimiter"></div>
+            <input class="search-text" type="search" name="search-text" value="" placeholder="Введите слово">
+            <input class="search-do" type="submit" name="search-do" value="Искать">
+          </div>
+          <div class="aside-recent">
+            <h3 class="search-title">Популярные статьи</h3>
+            <div class="search-delimiter"></div>
+            <div class="recent-item">
+              <p>Ut enim ad minim veniam, quis nostrud</p>
+              <span>15/10/2021</span>
+            </div>
+            <div class="recent-item">
+              <p>Excepteur sint occaecat cupidatat</p>
+              <span>08/09/2021</span>
+            </div>
+            <div class="recent-item">
+              <p>Duis aute irure dolor in reprehenderit</p>
+              <span>29/08/2021</span>
+            </div>
+          </div>
+        </aside>
+      </article>
+    </main>
+    <footer>
+        <nav>
+          <ul>
+            <li><a href="index.html" class="menu-element" title="На главную">Главная</a></li>
+            <li><a href="#services" class="menu-element" data-link="services" title="Общая информация">Услуги</a></li>
+            <li><a href="gallery.html" class="menu-element" title="Фотогалерея">Галерея</a></li>
+            <li><a href="contacts.html" class="menu-element" title="Контактная информация">Контакты</a></li>
+            <li><a href="blog.html" class="menu-element" title="На страницу блога">Блог</a></li>
+          </ul>
+        </nav>
+        <div class="brand">
+          <img src="img/logo.png" alt="Логотип сайта">
+          <span>AWESOME</span>
+        </div>
+        <div class="social">
+        <a href="#" title="Facebook" target="_blank">
+          <img class="social-img" src="img/social/facebook.png" alt="Facebook">
+        </a>
+        <a href="#" title="LinkedIn" target="_blank">
+          <img class="social-img" src="img/social/linkedin.png" alt="LinkedIn">
+        </a>
+        <a href="#" title="Instagram" target="_blank">
+          <img class="social-img" src="img/social/instagram.png" alt="Instagram">
+        </a>
+        <a href="#" title="Twitter" target="_blank">
+          <img class="social-img" src="img/social/twitter.png" alt="Twitter">
+        </a>
+        <a href="#" title="Tumblr" target="_blank">
+          <img class="social-img" src="img/social/tumblr.png" alt="Tumblr">
+        </a>
+      </div>
+      <div class="copyright">© Very First Page 2026</div>
+      </footer>
+  </body>
+</html>

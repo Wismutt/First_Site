@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "OpenSans-Light";
+  src: url("../fonts/OpenSans-Light.ttf") format("ttf"),
+       url("../fonts/OpenSans-Regular.ttf") format("ttf"),
+       url("../fonts/OpenSans-SemiBold.ttf") format("ttf");
+  font-weight: 300;
+  font-style: normal;
+}

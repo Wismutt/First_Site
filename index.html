@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <title>My site</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/fonts.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap&subset=cyrillic" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/blog.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="img/logo.png" alt="Логотип сайта">
+      	<ul>
+      		<li><a href="index.html" class="menu-element" data-link="top" title="На главную">Главная</a></li>
+      		<li><a href="#services" class="menu-element" data-link="services" title="Об услугах">Услуги</a></li>
+      		<li><a href="gallery.html" class="menu-element" title="Фотогалерея">Галерея</a></li>
+      		<li><a href="contacts.html" class="menu-element" title="Контактные данные">Контакты</a></li>
+          <li><a href="blog.html" class="menu-element" title="На страницу блога">Блог</a></li>
+      	</ul>
+        <div id="hamburger" class="icon ">&#9776;</div>
+      </nav>
+    </header>
+    <main>
+      <section id="top">
+        <img class="top-image" src="img/main1.jpg" alt="Обложка страницы">
+      </section>
+      <section class="services" id="services">
+      	<h1>Наши услуги</h1>
+        <div class="delimiter"></div>
+        <p class="main-title-description">Мы создаем цифровое будущее</p>
+      	<p>Добро пожаловать в AWESOME — пространство, где инновационные идеи превращаются в работающие решения</p>
+        <div class="services-container">
+          <div class="container-row">
+            <div class="row-item">
+              <img class="item-img" src="img/icon-1.png" alt="">
+              <h2>Разработка адаптивных сайтов</h2>
+              <p>Создание современных веб-ресурсов, которые идеально отображаются на любых устройствах — от смартфонов до широкоформатных мониторов. Мы уделяем особое внимание удобству пользователей и скорости загрузки.</p>
+            </div>
+            <div class="row-item">
+              <img class="item-img" src="img/icon-2.png" alt="">
+              <h2>Проектирование UI/UX дизайна</h2>
+              <p>Разработка интуитивно понятных и эстетичных интерфейсов. Мы изучаем поведение ваших клиентов, чтобы каждая кнопка на сайте была на своем месте и вела к целевому действию.</p>
+            </div>
+            <div class="row-item">
+              <img class="item-img" src="img/icon-3.png" alt="">
+              <h2>Техническая поддержка 24/7</h2>
+              <p>Комплексное сопровождение вашего проекта после запуска. Мы следим за безопасностью, обновляем компоненты и оперативно вносим правки, чтобы ваш бизнес работал без пауз.</p>
+            </div>
+            <div class="row-item">
+              <img class="item-img" src="img/icon-4.png" alt="">
+              <h2>Поисковая оптимизация (SEO)</h2>
+              <p>Вывод вашего сайта на первые позиции в поисковых системах. Мы работаем над структурой и контентом, чтобы целевая аудитория находила вас быстрее конкурентов.</p>
+            </div>
+            <div class="row-item">
+              <img class="item-img" src="img/icon-5.png" alt="">
+              <h2>Брендинг и фирменный стиль</h2>
+              <p>Создание уникального визуального образа вашей компании. Разработка логотипов, подбор шрифтовых пар (например, Roboto и OpenSans) и цветовых схем, которые выделят вас на рынке.</p>
+            </div>
+            <div class="row-item">
+              <img class="item-img" src="img/icon-6.png" alt="">
+              <h2>Аудит и аналитика</h2>
+              <p>Глубокий анализ существующего сайта на наличие ошибок и точек роста. Мы проверяем чистоту кода, скорость работы скриптов и даем рекомендации по улучшению конверсии.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="overlay black-back">
+        <h2 class="main-title">Подробности</h2>
+        <div class="delimiter"></div>
+        <p class="main-title-description">Узнать подробности можно по кнопке ниже</p>
+        <button class="common-button" type="button" name="button">Узнать</button>
+      </section>
+      <section class="portfolio" id="portfolio">
+        <h2 class="main-title">Наши работы</h2>
+        <div class="delimiter"></div>
+        <p class="main-title-description">Ниже представлено описание работ</p>
+        <div class="portfolio-container">
+          <div class="portfolio-item" style="background-image: url('img/photo1.png')" data-src="img/photo1.png">
+            <div class="description-container">
+              <p class="portfolio-title">Проект «Digital Mind»</p>
+              <p class="portfolio-description">
+              Инновационная платформа для анализа данных, объединяющая искусственный интеллект и интуитивно понятный интерфейс для бизнеса.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-item" style="background-image: url('img/photo2.png')" data-src="img/photo2.png">
+            <div class="description-container">
+              <p class="portfolio-title">Студия «Minimalism»</p>
+              <p class="portfolio-description">
+              Разработка лаконичного визуального стиля и адаптивного веб-сайта для архитектурного бюро с акцентом на чистые линии.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-item" style="background-image: url('img/photo3.png')" data-src="img/photo3.png">
+            <div class="description-container">
+              <p class="portfolio-title">Экосистема «Pure Green»</p>
+              <p class="portfolio-description">
+              Комплексное брендирование и создание интернет-магазина для бренда органической косметики с глубокой SEO-оптимизацией.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-item" style="background-image: url('img/photo4.png')" data-src="img/photo4.png">
+            <div class="description-container">
+              <p class="portfolio-title">Приложение «Skyline»</p>
+              <p class="portfolio-description">
+              Проектирование интерфейса мобильного приложения для путешественников, обеспечивающее плавную навигацию и доступ к услугам 24/7.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-item" style="background-image: url('img/photo5.png')" data-src="img/photo5.png">
+            <div class="description-container">
+              <p class="portfolio-title">Платформа «EduTech»</p>
+              <p class="portfolio-description">
+              Образовательный портал с интерактивными элементами управления и гибкой системой настройки личного кабинета пользователя.
+              </p>
+            </div>
+          </div>
+          <div class="portfolio-item" style="background-image: url('img/photo6.png')" data-src="img/photo6.png">
+            <div class="description-container">
+              <p class="portfolio-title">Агентство «Creative Flow»</p>
+              <p class="portfolio-description">
+              Ребрендинг рекламного агентства и создание портфолио с динамическими эффектами при наведении, подчеркивающими креативный подход.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="contact" id="contact">
+        <h2 class="main-title">Контактная форма</h1>
+          <div class="delimiter"></div>
+            <p class="main-title-description">С радостью ответим на любой вопрос</p>
+              <form id="contactform" method="post" action="contact.php" class="contact-form">
+                <input name="name" type="text" class="col" placeholder="Ваше имя *" required>
+                <input name="email" type="email" class="col" placeholder="E-mail адрес *" required>
+                <input name="theme" type="text" class="col" placeholder="Тема сообщения">
+                <input name="phone" type="tel" class="col" placeholder="Номер телефона">
+                <textarea name="comment" class="row-col" placeholder="Сообщение *" required></textarea>
+                <span class="row-col check">
+                  <input id="accept" type="checkbox" class="" required>
+                  <label for="accept">Я прочитал(а) и принимаю условия
+                  <a href="#">Пользовательского соглашения</a></label>
+                </span>
+                <input type="submit" id="submit" class="submit btn" value="Отправить сообщение">
+              </form>
+      </section>
+      <section class="testimonials">
+        <h1 class="main-title">Отзывы</h1>
+        <div class="delimiter"></div>
+        <p class="main-title-description">Наши клиенты о нас</p>
+        <!-- Внешний блок -->
+        <div class="testimonials-container">
+          <!-- обёртка -->
+          <div class="testimonials-inner">
+            <!-- элемент -->
+            <div class="testimonials-card">
+              <div class="card-row">
+                <img class="card-img" src="img/testimonials/1.jpg" alt="">
+                <div class="card-head">
+                  <h4>Angelina Glory</h4>
+                  <span>25/02/2021</span>
+                </div>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiu</p>
+            </div>
+            <!-- элемент -->
+            <div class="testimonials-card">
+              <div class="card-row">
+                <img class="card-img" src="img/testimonials/4.jpg" alt="">
+                <div class="card-head">
+                  <h4>David Timber</h4>
+                  <span>15/03/2021</span>
+                </div>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiu</p>
+            </div>
+            <!-- элемент -->
+            <div class="testimonials-card">
+              <div class="card-row">
+                <img class="card-img" src="img/testimonials/5.jpg" alt="">
+                <div class="card-head">
+                  <h4>Chack Horles</h4>
+                  <span>06/04/2021</span>
+                </div>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiu</p>
+            </div>
+            <!-- элемент -->
+            <div class="testimonials-card">
+              <div class="card-row">
+                <img class="card-img" src="img/testimonials/2.jpg" alt="">
+                <div class="card-head">
+                  <h4>Rachel Trimburry</h4>
+                  <span>19/04/2021</span>
+                </div>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiu</p>
+            </div>
+            <!-- элемент -->
+            <div class="testimonials-card">
+              <div class="card-row">
+                <img class="card-img" src="img/testimonials/3.jpg" alt="">
+                <div class="card-head">
+                  <h4>Lana Curtis</h4>
+                  <span>29/04/2021</span>
+                </div>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiu</p>
+            </div>
+            <!-- элемент -->
+            <div class="testimonials-card">
+              <div class="card-row">
+                <img class="card-img" src="img/testimonials/6.jpg" alt="">
+                <div class="card-head">
+                  <h4>Mike Hopkins</h4>
+                  <span>05/05/2021</span>
+                </div>
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiu</p>
+            </div>
+          </div>
+          <!-- кнопки -->
+              <div class="testimonials-controls">
+                <div class="control-item active"></div>
+                <div class="control-item"></div>
+                <div class="control-item"></div>
+              </div>
+        </div>
+      </section>
+      <footer>
+        <nav>
+          <ul>
+            <li><a href="index.html" class="menu-element" data-link="top" title="На главную">Главная</a></li>
+            <li><a href="#services" class="menu-element" data-link="services" title="Общая информация">Услуги</a></li>
+            <li><a href="gallery.html" class="menu-element" title="Фотогалерея">Галерея</a></li>
+            <li><a href="contacts.html" class="menu-element" title="Контактная информация">Контакты</a></li>
+            <li><a href="blog.html" class="menu-element" title="На страницу блога">Блог</a></li>
+          </ul>
+        </nav>
+        <div class="brand">
+          <img src="img/logo.png" alt="Логотип сайта">
+          <span>AWESOME</span>
+        </div>
+        <div class="social">
+        <a href="#" title="Facebook" target="_blank">
+          <img class="social-img" src="img/social/facebook.png" alt="Facebook">
+        </a>
+        <a href="#" title="LinkedIn" target="_blank">
+          <img class="social-img" src="img/social/linkedin.png" alt="LinkedIn">
+        </a>
+        <a href="#" title="Instagram" target="_blank">
+          <img class="social-img" src="img/social/instagram.png" alt="Instagram">
+        </a>
+        <a href="#" title="Twitter" target="_blank">
+          <img class="social-img" src="img/social/twitter.png" alt="Twitter">
+        </a>
+        <a href="#" title="Tumblr" target="_blank">
+          <img class="social-img" src="img/social/tumblr.png" alt="Tumblr">
+        </a>
+      </div>
+      <div class="copyright">© Very First Page 2026</div>
+      </footer>
+    </main>
+  </body>
+</html>
