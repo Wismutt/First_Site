@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <title>My site</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/fonts.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500&display=swap&subset=cyrillic" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha2/css/bootstrap.min.css" integrity="sha384-DhY6onE6f3zzKbjUPRc2hOzGAdEf4/Dz+WJwBvEYL/lkkIsI3ihufq9hk9K4lVoK" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/blog.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="img/logo.png" alt="Логотип сайта">
+      	<ul>
+      		<li><a href="index.html" class="menu-element" title="На главную">Главная</a></li>
+      		<li><a href="#services" class="menu-element" data-link="services" title="Об услугах">Услуги</a></li>
+      		<li><a href="gallery.html" class="menu-element" title="Фотогалерея">Галерея</a></li>
+      		<li><a href="contacts.html" class="menu-element" title="Контактные данные">Контакты</a></li>
+          <li><a href="blog.html" class="menu-element" title="На страницу блога">Блог</a></li>
+          <li><a href="shop.html" class="menu-element" title="Перейти в магазин">Магазин</a></li>
+      	</ul>
+        <div id="hamburger" class="icon ">&#9776;</div>
+      </nav>
+    </header>
+    <main>
+      <section id="top">
+        <img class="top-image" src="img/main1.jpg" alt="Обложка страницы">
+      </section>
+      <section class="py-5 text-center container">
+        <div class="row py-lg-5">
+          <div class="col-lg-6 col-md-8 mx-auto">
+            <h1 class="font-weight-light">Магазин</h1>
+            <p class="lead text-muted">Здесь будут карточки товаров нашего магазина. У них будут фото, название, описание и цена.</p>
+            <p>
+              <a href="#" class="btn btn-primary my-2">Main call to action</a>
+              <a href="#" class="btn btn-secondary my-2">Secondary action</a>
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="album py-5 bg-light">
+        <div class="container">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item1.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Беспроводные наушники</strong><br>Наушники с шумоподавлением и временем работы до 30 часов. Идеальны для музыки и звонков.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">89 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item2.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Умные часы</strong><br>Стильные смарт-часы с мониторингом здоровья, GPS и уведомлениями прямо на запястье.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">199 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item3.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Портативная колонка</strong><br>Водонепроницаемая Bluetooth-колонка с мощным звуком и зарядом на 20 часов работы.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">59 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item4.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Механическая клавиатура</strong><br>Компактная игровая клавиатура с RGB-подсветкой и тактильными переключателями.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">120 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item5.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Веб-камера HD</strong><br>Камера с разрешением 1080p и встроенным микрофоном. Отлично подходит для видеозвонков и стримов.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">75 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item6.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Игровая мышь</strong><br>Эргономичная мышь с настраиваемым DPI до 16000 и программируемыми кнопками.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">45 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item7.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Power Bank 20000 мАч</strong><br>Мощный внешний аккумулятор с быстрой зарядкой и двумя USB-портами для зарядки устройств.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">35 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item8.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Подставка для ноутбука</strong><br>Алюминиевая подставка с регулируемым углом наклона и встроенным USB-хабом на 3 порта.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">55 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img class="w-100" alt="" src="img/shop/item9.jpg">
+                <div class="card-body">
+                  <p class="card-text"><strong>Светодиодная лампа для монитора</strong><br>Умная LED-лампа, крепящаяся на монитор, с регулировкой яркости и цветовой температуры. Снижает усталость глаз при долгой работе за компьютером.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-primary">Buy</button>
+                      <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    </div>
+                    <small class="text-muted">29 $</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+        <nav>
+          <ul>
+            <li><a href="index.html" class="menu-element" title="На главную">Главная</a></li>
+            <li><a href="#services" class="menu-element" data-link="services" title="Общая информация">Услуги</a></li>
+            <li><a href="gallery.html" class="menu-element" title="Фотогалерея">Галерея</a></li>
+            <li><a href="contacts.html" class="menu-element" title="Контактная информация">Контакты</a></li>
+            <li><a href="blog.html" class="menu-element" title="На страницу блога">Блог</a></li>
+            <li><a href="shop.html" class="menu-element" title="Перейти в магазин">Магазин</a></li>
+          </ul>
+        </nav>
+        <div class="brand">
+          <img src="img/logo.png" alt="Логотип сайта">
+          <span>AWESOME</span>
+        </div>
+        <div class="social">
+        <a href="#" title="Facebook" target="_blank">
+          <img class="social-img" src="img/social/facebook.png" alt="Facebook">
+        </a>
+        <a href="#" title="LinkedIn" target="_blank">
+          <img class="social-img" src="img/social/linkedin.png" alt="LinkedIn">
+        </a>
+        <a href="#" title="Instagram" target="_blank">
+          <img class="social-img" src="img/social/instagram.png" alt="Instagram">
+        </a>
+        <a href="#" title="Twitter" target="_blank">
+          <img class="social-img" src="img/social/twitter.png" alt="Twitter">
+        </a>
+        <a href="#" title="Tumblr" target="_blank">
+          <img class="social-img" src="img/social/tumblr.png" alt="Tumblr">
+        </a>
+      </div>
+      <div class="copyright">© Very First Page 2026</div>
+      </footer>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha2/js/bootstrap.bundle.min.js" integrity="sha384-BOsAfwzjNJHrJ8cZidOg56tcQWfp6y72vEJ8xQ9w6Quywb24iOsW913URv1IS4GD" crossorigin="anonymous"></script>
+  </body>
+</html>
